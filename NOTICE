@@ -1,0 +1,13 @@
+pycld3 Windows x64 Wheel
+Copyright (c) 2025 Custom Windows Build Team
+
+Includes components from:
+- pycld3 (https://github.com/bsolomon1124/pycld3)
+  Copyright (c) 2019 Brad Solomon
+- Google Compact Language Detector 3 (CLD3)
+  Copyright (c) Google LLC
+- Protocol Buffers (protobuf)
+  Copyright (c) Google LLC
+
+Licensed under the Apache License, Version 2.0.
+See the LICENSE file for details.
